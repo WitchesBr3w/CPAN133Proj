@@ -9,8 +9,22 @@
 while true
 do
     echo
+    echo "===== Linux Command Manager ====="
+    echo "1. Create a File"
+    echo "2. Create a Directory"
+    echo "3. View Files and Directories"
+    echo "4. Copy a File"
+    echo "5. Move or Rename a File"
+    echo "6. Delete a File"
+    echo "7. Search for a File"
+    echo "8. View File Contents"
+    echo "9. View Current Directory"
+    echo "10. Recycle Bin"
+    echo "11. Exit"
+    echo
+
     echo "Please select an option from the menu (1-11):"
-    read -r choice
+    read -r choice || break
 
     if [ -z "$choice" ]; then
         echo "Error: You did not enter a selection."
@@ -28,46 +42,45 @@ do
     case "$choice" in
         1)
             echo "You selected: Create a File"
-            break
+            createFile
             ;;
         2)
             echo "You selected: Create a Directory"
-            break
+            createDirectory
             ;;
         3)
             echo "You selected: View Files and Directories"
-            break
+            viewFiles
             ;;
         4)
             echo "You selected: Copy a File"
-            break
+            copyFile
             ;;
         5)
             echo "You selected: Move or Rename a File"
-            break
+            moveFile
             ;;
         6)
             echo "You selected: Delete a File"
-            break
+            deleteFile
             ;;
         7)
             echo "You selected: Search for a File"
-            break
+            searchFile
             ;;
         8)
             echo "You selected: View File Contents"
-            break
+            viewContents
             ;;
         9)
             echo "You selected: View Current Directory"
-            break
+            viewDirectory
             ;;
         10)
             echo "You selected: Recycle Bin"
-            break
+            recycleBin
             ;;
         11)
-            echo "You selected: Exit"
             echo "Thank you for using Linux Command Manager."
             break
             ;;
